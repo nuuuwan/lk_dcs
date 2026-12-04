@@ -1,7 +1,7 @@
 # CCPI by subgroup `2026-11`
 
 ![Latest Data](https://img.shields.io/badge/latest_data-2026_Nov-green)
-![Last Checked](https://img.shields.io/badge/last_checked-2026--12--03-purple)
+![Last Checked](https://img.shields.io/badge/last_checked-2026--12--04-purple)
 
 Source: <https://www.statistics.gov.lk/Resource/en/InflationAndPrices/CCPI/CCPI_2021_InflationSubGroupwiseChart.pdf>
 
